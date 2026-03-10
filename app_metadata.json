@@ -1,0 +1,47 @@
+{
+  "appgroup_id": "69b06436f089312d6c3340dd",
+  "appgroup_name": "Einfache Datenerfassung",
+  "apps": {
+    "datenerfassung": {
+      "app_id": "69b064254b5694e8cf24d8b2",
+      "name": "Datenerfassung",
+      "controls": {
+        "foo": {
+          "identifier": "foo",
+          "label": "Foo",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`/`None`).",
+          "required": null,
+          "in_list": true,
+          "in_mobile_list": true,
+          "in_text": true,
+          "in_structured_search": false,
+          "in_fulltext_search": false,
+          "in_expert_search": true
+        },
+        "bar": {
+          "identifier": "bar",
+          "label": "Bar",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`/`None`).",
+          "required": null,
+          "in_list": true,
+          "in_mobile_list": true,
+          "in_text": true,
+          "in_structured_search": false,
+          "in_fulltext_search": false,
+          "in_expert_search": true
+        }
+      }
+    }
+  },
+  "metadata": {
+    "apps_list": [
+      "Datenerfassung"
+    ]
+  }
+}
